@@ -1,0 +1,134 @@
+/* รูปแบบการจัดตำแหน่งให้ทุกสิ่งอยู่กลาง */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+    margin: 0;
+    padding: 0;
+}
+
+body.dark {
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+.app-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 450px;
+    width: 100%;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* สีกรอบของ container เมื่อเปลี่ยนธีม */
+body.dark .container {
+    background-color: #333;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #333;
+    transition: color 0.3s;
+}
+
+body.dark h1 {
+    color: #f4f4f4;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+body.dark input[type="text"] {
+    border-color: #888;
+}
+
+/* เปลี่ยนสีปุ่มเมื่อธีมมืด */
+button {
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+body.dark button {
+    background-color: #6200ea;
+}
+
+/* ปรับปุ่มดาวน์โหลด */
+#downloadBtn {
+    display: none;
+    margin-top: 20px;
+    background-color: #007bff;
+    width: 100%;
+}
+
+#downloadBtn:hover {
+    background-color: #0056b3;
+}
+
+body.dark #downloadBtn {
+    background-color: #03a9f4;
+}
+
+#qrcode img {
+    max-width: 100%;
+    max-height: 300px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* ปุ่มเปลี่ยนธีม */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    outline: none;
+    transition: color 0.3s;
+}
+
+body.dark .theme-toggle {
+    color: #fff;
+}
+
+/* ปรับการแสดงธีม */
+body.dark .theme-toggle {
+    color: #f4f4f4;
+}
